@@ -1,0 +1,70 @@
+# Built application files
+*.apk
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+/build/
+/captures/
+/outputs/
+
+# Gradle files
+.gradle/
+build/
+!gradle-wrapper.jar
+
+# Gradle wrapper
+gradle-wrapper.jar
+gradle-wrapper.properties
+
+# Android Studio
+/.idea/
+/idea/workspace.xml
+.idea/modules.xml
+.idea/*.iml
+*.iml
+
+# Local configuration (sdk paths, etc)
+local.properties
+
+# Signing files
+*.jks
+*.keystore
+
+# IntelliJ
+out/
+
+# User-specific files
+*.log
+*.swp
+
+# Kotlin
+*.kotlin_module
+
+# Proguard
+proguard/
+
+# NDK
+obj/
+.externalNativeBuild
+
+# Misc
+.DS_Store
+*.zip
+
+# Google Services (keep secret)
+google-services.json
+
+# Flutter (if present)
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
